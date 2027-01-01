@@ -24,7 +24,7 @@ export function Euler() {
   const timer = useRef(0)
   const [thrown, setThrown] = useState('')
   const [shown, setShown] = useState(FIRST_SHOWN)
-  const [sound, setSound] = useState(false)
+  const [sound, setSound] = useState(true)
   const [announced, setAnnounced] = useState('')
   const toy = useRef<HTMLDivElement>(null)
   const openOnTap = useRef(true)
