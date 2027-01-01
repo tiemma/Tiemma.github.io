@@ -57,8 +57,7 @@ export function App() {
             explains who owns it and what breaks if you touch it, opens the fix, then proves it worked.
           </p>
           <p>
-            One live map covers cloud, Kubernetes, GPUs, databases and SaaS, for engineers and their AI agents. Data centers
-            use it to price and monitor their hardware, and to plan migrations.
+            One live map covers cloud, Kubernetes, GPUs, databases and SaaS, for engineers and their AI agents.
           </p>
           <p>Before that I worked at or with</p>
           <Companies />
