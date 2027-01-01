@@ -1,0 +1,126 @@
+.section {
+  margin-top: var(--gap);
+}
+
+.section > h2 {
+  margin-bottom: 1rem;
+}
+
+.section > p + p {
+  margin-top: 1rem;
+}
+
+.toy {
+  display: grid;
+  grid-template-columns: 6.5rem 17rem;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2.5rem 0;
+  padding-inline: 4.5rem 2rem;
+}
+
+.toy canvas {
+  width: 100%;
+  height: auto;
+}
+
+.punches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.1rem;
+  font-size: var(--text-small);
+}
+
+.punches button {
+  padding-block: 0.4rem;
+  transition:
+    color 150ms ease,
+    transform 160ms var(--ease-out);
+}
+
+.punches button:active {
+  transform: scale(0.96);
+}
+
+.punches span {
+  color: var(--ink);
+}
+
+.punches .sound {
+  margin-left: auto;
+}
+
+.caption {
+  min-height: 5.25rem;
+  margin-top: 1.25rem;
+}
+
+.combo,
+.caption span {
+  color: var(--ink);
+}
+
+.solved {
+  margin-top: 1.5rem;
+  color: var(--ink);
+}
+
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(21, 1fr);
+  margin: 0.6rem -0.35rem 0;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.numbers a {
+  display: grid;
+  place-items: center;
+  height: 1.75rem;
+  color: var(--soft);
+  text-decoration: none;
+}
+
+.numbers a::after {
+  content: none;
+}
+
+.skip:not(:focus) {
+  position: absolute;
+  clip-path: inset(50%);
+}
+
+.numbers a[aria-current='true'] {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .punches button:hover {
+    color: var(--ink);
+  }
+}
+
+@media (max-width: 40rem) {
+  .toy {
+    grid-template-columns: 4.75rem minmax(0, 12rem);
+    padding-inline: 1.5rem 0;
+  }
+
+  .caption {
+    min-height: 6.75rem;
+  }
+
+  .punches button {
+    padding-block: 0.75rem;
+  }
+
+  .numbers {
+    grid-template-columns: repeat(10, 1fr);
+  }
+
+  .numbers a {
+    height: 2.5rem;
+    font-size: var(--text-small);
+  }
+}
