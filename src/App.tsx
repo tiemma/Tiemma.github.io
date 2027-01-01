@@ -80,8 +80,12 @@ export function App() {
         <section className={styles.section}>
           <h2>Community</h2>
           <p>
-            I started the Google Cloud community in Lagos, helped grow the Google communities in Lagos and at UNILAG, and
-            helped tens of thousands of people in Nigeria get into Linux.
+            I led the Google Cloud community in Lagos, helped grow the Google communities in Lagos and at UNILAG, and helped
+            thousands of people in Nigeria get into Linux.
+          </p>
+          <p>
+            Fellows from Linux Lagos and the Google programs, and people I mentored through Andela, have gone on to become
+            senior engineers, engineering leads and more.
           </p>
         </section>
         <Rows title="Open source" rows={PROJECTS} />
