@@ -91,8 +91,9 @@ export function App() {
             get into <Brand name="Linux" icon={linux} />.
           </p>
           <p>
-            Fellows from Linux Lagos and the Google programs, and people I mentored through{' '}
-            <Brand name="Andela" icon={andela} />, have gone on to become senior engineers, engineering leads and more.
+            People I taught and mentored through Linux Lagos, the Google programs and{' '}
+            <Brand name="Andela" icon={andela} /> now work as senior engineers and engineering leads. They did the hard part,
+            and I'm proud I got to help early on.
           </p>
         </section>
         <Rows title="Open source" rows={PROJECTS} />
