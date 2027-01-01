@@ -1,3 +1,5 @@
+const BLADE_SLIDE_S = 0.09
+
 let context: AudioContext | null = null
 let noise: AudioBuffer | null = null
 
@@ -51,4 +53,12 @@ export function playThud(power: number) {
   drop(ctx, at, 120 + power * 30, 38, 0.35 + power * 0.15, 0.24)
   drop(ctx, at, 420, 160, 0.2 + power * 0.1, 0.1)
   hiss(ctx, at, 'lowpass', 1400, 0.35, 0.07)
+}
+
+export function playSnip(closesInMs: number) {
+  const ctx = audio()
+  const closes = ctx.currentTime + Math.max(BLADE_SLIDE_S, closesInMs / 1000)
+  hiss(ctx, closes - BLADE_SLIDE_S, 'bandpass', 4200, 0.35, BLADE_SLIDE_S)
+  hiss(ctx, closes, 'highpass', 3000, 0.5, 0.05)
+  drop(ctx, closes, 2700, 1900, 0.12, 0.07)
 }

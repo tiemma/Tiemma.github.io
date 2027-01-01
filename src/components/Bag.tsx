@@ -41,7 +41,7 @@ const whileCut = (opacity: number): Keyframe[] => [
 
 export interface BagHandle {
   punch: (number: PunchNumber) => void
-  cut: () => void
+  cut: () => number | null
 }
 
 interface Props {
@@ -92,10 +92,10 @@ export function Bag({ ref, onPunch, onCut }: Props) {
       state.frame = requestAnimationFrame(swing)
     },
     cut() {
-      if (falling.current?.getAnimations().length) return
+      if (falling.current?.getAnimations().length) return null
       if (prefersStill()) {
         falling.current?.animate([{ opacity: 1 }, { opacity: 0 }, { opacity: 1 }], CUT_MS)
-        return
+        return 0
       }
       scissors.current?.animate(
         [
@@ -121,6 +121,7 @@ export function Bag({ ref, onPunch, onCut }: Props) {
         ],
         CUT_MS,
       )
+      return SNIP * CUT_MS
     },
   }))
 

@@ -3,7 +3,7 @@ import { EULER_TITLES, SOLVED_COUNT, isSolved, problemUrl, titleOf } from '../co
 import { LINKS } from '../content/profile'
 import { drawingFor } from '../drawings'
 import { PUNCHES, PUNCH_NUMBERS, type PunchNumber, isPunchNumber } from '../punches'
-import { playThud } from '../sound'
+import { playSnip, playThud } from '../sound'
 import { Bag, type BagHandle } from './Bag'
 import { Drawing } from './Drawing'
 import { SixSeven } from './SixSeven'
@@ -60,8 +60,9 @@ export function Euler() {
 
   const cut = useCallback(() => {
     open(combo.current === BEFORE_SCISSORS ? SIX_SEVEN : SCISSORS)
-    bag.current?.cut()
-  }, [open])
+    const closesIn = bag.current?.cut() ?? null
+    if (sound && closesIn !== null) playSnip(closesIn)
+  }, [open, sound])
 
   const toggleSound = () => {
     if (!sound) playThud(PUNCHES[2].power)
