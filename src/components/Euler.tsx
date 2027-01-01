@@ -87,7 +87,7 @@ export function Euler() {
     <section className={styles.section}>
       <h2>Boxing and Project Euler</h2>
       <p>
-        I ranked in the top 0.1% in Nigeria's national maths olympiads. These days it's Project Euler, in order and in
+        I ranked in the top 0.1% in Nigeria's national maths olympiads. These days it's Project Euler, in no order and in
         Go.
       </p>
       <p>

@@ -43,7 +43,7 @@ export function App() {
             I cofounded <CostGraph />. Before that, I worked on infrastructure at Twilio and AWS.
           </Name>
           <p>
-            I studied engineering, law and business. Outside work I box, rap, watch anime, and solve Project Euler in
+            I studied engineering, law and business. Outside work I box, rap, watch anime, and solve Project Euler in no
             order.
           </p>
         </section>
