@@ -47,7 +47,11 @@ export function App() {
           <Companies />
           <p>
             At Twilio I worked on the data centers. I led the onboarding that got my team running its own Kubernetes there,
-            and spent a year leading a small team that rebuilt how we managed power across the hardware.
+            and spent a year leading a small team that rebuilt how we managed power across thousands of nodes.
+          </p>
+          <p>
+            At Replex I worked on both product and engineering, building the Kubernetes cost and governance platform used by
+            companies like BMW and BMC. Cisco later acquired the company.
           </p>
           <p>
             I've also helped with cloud migrations: Twilio's email platform to AWS, and a client at Deimos from its own servers
