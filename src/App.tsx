@@ -83,7 +83,7 @@ export function App() {
         <section className={styles.section}>
           <h2>Community</h2>
           <p>
-            I led the <Brand name="Google Cloud" icon={googleCloud} /> community in Lagos, helped grow the{' '}
+            I started the <Brand name="Google Cloud" icon={googleCloud} /> community in Lagos, helped grow the{' '}
             <Brand name="Google" icon={google} /> communities in Lagos and at UNILAG, and helped thousands of people in Nigeria
             get into <Brand name="Linux" icon={linux} />.
           </p>
