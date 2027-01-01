@@ -19,6 +19,7 @@ import twilio from './assets/marks/twilio.svg'
 import vodafone from './assets/marks/vodafone.svg'
 import { Companies } from './components/Companies'
 import { Euler } from './components/Euler'
+import { Name } from './components/Name'
 import { Rows } from './components/Rows'
 import { DEGREES, LINKS, PROJECTS, WRITING } from './content/profile'
 
@@ -38,11 +39,9 @@ export function App() {
 
       <main>
         <section className={styles.intro}>
-          <h1>Emmanuel Bakare</h1>
-          <p>
-            Most people call me Bakman. I cofounded <CostGraph />. Before that, I worked on infrastructure at Twilio
-            and AWS.
-          </p>
+          <Name>
+            I cofounded <CostGraph />. Before that, I worked on infrastructure at Twilio and AWS.
+          </Name>
           <p>
             I studied engineering, law and business. Outside work I box, rap, watch anime, and solve Project Euler in
             order.
