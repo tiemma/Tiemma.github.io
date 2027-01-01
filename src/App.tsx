@@ -2,10 +2,18 @@ import styles from './App.module.css'
 import costgraph from './assets/costgraph.svg'
 import linkedin from './assets/linkedin.svg'
 import logo from './assets/logo.png'
-import bmw from './assets/bmw.svg'
-import microsoft from './assets/microsoft.svg'
-import vodafone from './assets/vodafone.svg'
 import portrait from './assets/machiavelli.jpg'
+import aws from './assets/marks/aws.svg'
+import bmw from './assets/marks/bmw.svg'
+import cisco from './assets/marks/cisco.svg'
+import cloudwatch from './assets/marks/cloudwatch.svg'
+import deimos from './assets/marks/deimos.svg'
+import googleCloud from './assets/marks/google-cloud.svg'
+import interswitch from './assets/marks/interswitch.svg'
+import microsoft from './assets/marks/microsoft.svg'
+import replex from './assets/marks/replex.png'
+import twilio from './assets/marks/twilio.svg'
+import vodafone from './assets/marks/vodafone.svg'
 import { Companies } from './components/Companies'
 import { Euler } from './components/Euler'
 import { Rows } from './components/Rows'
@@ -48,30 +56,39 @@ export function App() {
           <p>Before that I worked at or with</p>
           <Companies />
           <p>
-            At Twilio I worked on the data centers. I led the onboarding that got my team running its own Kubernetes there,
-            and spent a year leading a small team that rebuilt how we managed power across thousands of nodes.
+            At <Brand name="Twilio" icon={twilio} /> I got my team running its own Kubernetes in the data centers, then spent a
+            year leading a small team on power management across thousands of nodes.
           </p>
           <p>
-            At Replex I worked on both product and engineering, building the Kubernetes cost and governance platform used by
-            companies like <Brand name="BMW" icon={bmw} /> and <Brand name="Vodafone" icon={vodafone} />. Cisco later acquired
-            the company.
+            At <Brand name="Replex" icon={replex} /> I did product and engineering on a Kubernetes cost platform used by{' '}
+            <Brand name="BMW" icon={bmw} /> and <Brand name="Vodafone" icon={vodafone} />, later acquired by{' '}
+            <Brand name="Cisco" icon={cisco} />.
           </p>
           <p>
-            I've also helped with cloud migrations: Twilio's email platform to AWS, and a client at Deimos from its own servers
-            to Google Cloud.
+            I've also helped move Twilio's email platform to <Brand name="AWS" icon={aws} />, and a client at{' '}
+            <Brand name="Deimos" icon={deimos} /> to <Brand name="Google Cloud" icon={googleCloud} />.
           </p>
           <p>
-            Other highlights are embedded systems at GRIT Systems, blockchain engineering for private networks with{' '}
-            <Brand name="Microsoft" icon={microsoft} />{' '}
-            at Interswitch, and helping to <a href={LINKS.ipv6}>bring IPv6 to CloudWatch metrics</a> globally, amongst other things you can piece
-            together from my <Mention name="LinkedIn" icon={linkedin} url={LINKS.linkedin} />.
+            Other highlights are embedded systems at GRIT Systems, private blockchain networks with{' '}
+            <Brand name="Microsoft" icon={microsoft} /> at <Brand name="Interswitch" icon={interswitch} />, and helping{' '}
+            <a href={LINKS.ipv6}>
+              bring IPv6 to <Brand name="CloudWatch" icon={cloudwatch} /> metrics
+            </a>
+            . You can piece together the rest from my <Mention name="LinkedIn" icon={linkedin} url={LINKS.linkedin} />.
+          </p>
+        </section>
+        <section className={styles.section}>
+          <h2>Community</h2>
+          <p>
+            I started the Google Cloud community in Lagos, helped grow the Google communities in Lagos and at UNILAG, and
+            helped tens of thousands of people in Nigeria get into Linux.
           </p>
         </section>
         <Rows title="Open source" rows={PROJECTS} />
         <Rows title="Writing" rows={WRITING} />
         <Rows title="Studied" rows={DEGREES} />
 
-        <section className={styles.contact}>
+        <section className={styles.section}>
           <h2>Say hello</h2>
           <p>
             Write to <a href={`mailto:${LINKS.email}`}>{LINKS.email}</a>, or find me on <a href={LINKS.x}>X</a>.

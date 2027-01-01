@@ -34,7 +34,7 @@
 
 .intro,
 .work,
-.contact {
+.section {
   display: grid;
   gap: 1rem;
 }
@@ -44,7 +44,7 @@
 }
 
 .work,
-.contact {
+.section {
   margin-top: var(--gap);
 }
 
