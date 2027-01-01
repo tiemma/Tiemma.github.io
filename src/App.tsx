@@ -40,11 +40,11 @@ export function App() {
       <main>
         <section className={styles.intro}>
           <Name>
-            I cofounded <CostGraph />. Before that, I worked on infrastructure at Twilio and AWS.
+            I cofounded <CostGraph /> after years of working on infrastructure at Twilio and AWS.
           </Name>
           <p>
-            I studied engineering, law and business. Outside work I box, rap, watch anime, and solve Project Euler in no
-            order.
+            I trained as an engineer, then studied law and business. Outside work it's boxing, rap, anime and Project Euler, in
+            no order.
           </p>
         </section>
 
@@ -62,38 +62,38 @@ export function App() {
           <p>Before that I worked at or with</p>
           <Companies />
           <p>
-            At <Brand name="Twilio" icon={twilio} /> I got my team running its own Kubernetes in the data centers, then spent a
-            year leading a small team on power management across thousands of nodes.
+            At <Brand name="Twilio" icon={twilio} />, my team took on its own Kubernetes in the data centers and was ready for
+            Black Friday with no downtime. I led the onboarding, then a small team that rebuilt power management across
+            thousands of nodes and cut noise and manual work by over 90%.
           </p>
           <p>
-            At <Brand name="Replex" icon={replex} /> I did product and engineering on a Kubernetes cost platform used by{' '}
-            <Brand name="BMW" icon={bmw} /> and <Brand name="Vodafone" icon={vodafone} />, later acquired by{' '}
-            <Brand name="Cisco" icon={cisco} />.
+            At <Brand name="Replex" icon={replex} />, we built the Kubernetes cost platform used by{' '}
+            <Brand name="BMW" icon={bmw} /> and <Brand name="Vodafone" icon={vodafone} />, and{' '}
+            <Brand name="Cisco" icon={cisco} /> later bought the company. I worked across product and engineering.
           </p>
           <p>
-            I've also helped move Twilio's email platform to <Brand name="AWS" icon={aws} />, and a client at{' '}
-            <Brand name="Deimos" icon={deimos} /> to <Brand name="Google Cloud" icon={googleCloud} />.
+            I also helped with two big cloud moves: Twilio's email platform to <Brand name="AWS" icon={aws} />, and a{' '}
+            <Brand name="Deimos" icon={deimos} /> client to <Brand name="Google Cloud" icon={googleCloud} />.
           </p>
           <p>
-            Other highlights are embedded systems at GRIT Systems, private blockchain networks with{' '}
+            Before and between those came embedded systems at GRIT Systems, private blockchain networks with{' '}
             <Brand name="Microsoft" icon={microsoft} /> at <Brand name="Interswitch" icon={interswitch} />, and helping{' '}
             <a href={LINKS.ipv6}>
               bring IPv6 to <Brand name="CloudWatch" icon={cloudwatch} /> metrics
             </a>
-            . You can piece together the rest from my <Mention name="LinkedIn" icon={linkedin} url={LINKS.linkedin} />.
+            . The rest is on my <Mention name="LinkedIn" icon={linkedin} url={LINKS.linkedin} />.
           </p>
         </section>
         <section className={styles.section}>
           <h2>Community</h2>
           <p>
-            I started the <Brand name="Google Cloud" icon={googleCloud} /> community in Lagos, helped grow the{' '}
-            <Brand name="Google" icon={google} /> communities in Lagos and at UNILAG, and helped thousands of people in Nigeria
-            get into <Brand name="Linux" icon={linux} />.
+            I started the <Brand name="Google Cloud" icon={googleCloud} /> community in Lagos and helped the{' '}
+            <Brand name="Google" icon={google} /> communities there and at UNILAG grow. With{' '}
+            <Brand name="Linux Lagos" icon={linux} />, thousands of people in Nigeria got into Linux.
           </p>
           <p>
-            People I taught and mentored through Linux Lagos, the Google programs and{' '}
-            <Brand name="Andela" icon={andela} /> now work as senior engineers and engineering leads. They did the hard part,
-            and I'm proud I got to help early on.
+            Some of them, and some of the engineers I mentored through <Brand name="Andela" icon={andela} />, are senior
+            engineers and engineering leads today.
           </p>
         </section>
         <Rows title="Open source" rows={PROJECTS} />
