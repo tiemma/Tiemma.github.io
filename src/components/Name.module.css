@@ -1,0 +1,76 @@
+.name {
+  --move: 620ms;
+
+  position: relative;
+  white-space: nowrap;
+}
+
+.man,
+.bak,
+.hop {
+  display: inline-block;
+}
+
+.man,
+.bak {
+  transition: transform var(--move) var(--ease-out);
+}
+
+.spare {
+  transition: opacity 260ms ease 240ms;
+}
+
+.name[data-together='true'] .spare {
+  opacity: 0;
+  transition-delay: 0ms;
+}
+
+.name[data-together='true'] .bak {
+  transform: translateX(var(--bak));
+}
+
+.name[data-together='true'] .man {
+  transform: translateX(var(--man));
+}
+
+.name[data-together='true'] .hop {
+  animation: hop var(--move) var(--ease-out);
+}
+
+.name[data-together='false'] .hop {
+  animation: hop-back var(--move) var(--ease-out);
+}
+
+.nick {
+  position: relative;
+  color: var(--ink);
+  text-decoration: underline dotted var(--soft);
+  text-underline-offset: 0.25em;
+}
+
+@keyframes hop {
+  25% {
+    transform: translateY(-1em);
+  }
+}
+
+@keyframes hop-back {
+  25% {
+    transform: translateY(-1em);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .name[data-together] .man,
+  .name[data-together] .bak {
+    transform: none;
+  }
+
+  .name[data-together] .hop {
+    animation: none;
+  }
+
+  .name[data-together='true'] .spare {
+    opacity: 0.3;
+  }
+}

@@ -1,0 +1,43 @@
+.section {
+  margin-top: var(--gap);
+}
+
+.section ul {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.section li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  column-gap: 0.75rem;
+}
+
+.name {
+  color: var(--ink);
+}
+
+.end {
+  grid-column: 3;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 40rem) {
+  .section ul {
+    gap: 1.1rem;
+  }
+
+  .section li {
+    grid-template-columns: 1fr auto;
+  }
+
+  .about {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  .end {
+    grid-column: 2;
+  }
+}
