@@ -2,7 +2,9 @@ import styles from './App.module.css'
 import costgraph from './assets/costgraph.svg'
 import linkedin from './assets/linkedin.svg'
 import logo from './assets/logo.png'
+import bmw from './assets/bmw.svg'
 import microsoft from './assets/microsoft.svg'
+import vodafone from './assets/vodafone.svg'
 import portrait from './assets/machiavelli.jpg'
 import { Companies } from './components/Companies'
 import { Euler } from './components/Euler'
@@ -51,7 +53,8 @@ export function App() {
           </p>
           <p>
             At Replex I worked on both product and engineering, building the Kubernetes cost and governance platform used by
-            companies like BMW and BMC. Cisco later acquired the company.
+            companies like <Brand name="BMW" icon={bmw} /> and <Brand name="Vodafone" icon={vodafone} />. Cisco later acquired
+            the company.
           </p>
           <p>
             I've also helped with cloud migrations: Twilio's email platform to AWS, and a client at Deimos from its own servers
@@ -59,10 +62,7 @@ export function App() {
           </p>
           <p>
             Other highlights are embedded systems at GRIT Systems, blockchain engineering for private networks with{' '}
-            <span className={styles.mention}>
-              <img src={microsoft} alt="" width="16" height="16" />
-              Microsoft
-            </span>{' '}
+            <Brand name="Microsoft" icon={microsoft} />{' '}
             at Interswitch, and helping to <a href={LINKS.ipv6}>bring IPv6 to CloudWatch metrics</a> globally, amongst other things you can piece
             together from my <Mention name="LinkedIn" icon={linkedin} url={LINKS.linkedin} />.
           </p>
@@ -92,5 +92,14 @@ function Mention({ name, icon, url }: { name: string; icon: string; url: string 
       <img src={icon} alt="" width="16" height="16" />
       {name}
     </a>
+  )
+}
+
+function Brand({ name, icon }: { name: string; icon: string }) {
+  return (
+    <span className={styles.mention}>
+      <img src={icon} alt="" width="16" height="16" />
+      {name}
+    </span>
   )
 }
