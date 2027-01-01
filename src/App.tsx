@@ -3,13 +3,16 @@ import costgraph from './assets/costgraph.svg'
 import linkedin from './assets/linkedin.svg'
 import logo from './assets/logo.png'
 import portrait from './assets/machiavelli.jpg'
+import andela from './assets/marks/andela.svg'
 import aws from './assets/marks/aws.svg'
 import bmw from './assets/marks/bmw.svg'
 import cisco from './assets/marks/cisco.svg'
 import cloudwatch from './assets/marks/cloudwatch.svg'
 import deimos from './assets/marks/deimos.svg'
+import google from './assets/marks/google.svg'
 import googleCloud from './assets/marks/google-cloud.svg'
 import interswitch from './assets/marks/interswitch.svg'
+import linux from './assets/marks/linux.svg'
 import microsoft from './assets/marks/microsoft.svg'
 import replex from './assets/marks/replex.png'
 import twilio from './assets/marks/twilio.svg'
@@ -80,12 +83,13 @@ export function App() {
         <section className={styles.section}>
           <h2>Community</h2>
           <p>
-            I led the Google Cloud community in Lagos, helped grow the Google communities in Lagos and at UNILAG, and helped
-            thousands of people in Nigeria get into Linux.
+            I led the <Brand name="Google Cloud" icon={googleCloud} /> community in Lagos, helped grow the{' '}
+            <Brand name="Google" icon={google} /> communities in Lagos and at UNILAG, and helped thousands of people in Nigeria
+            get into <Brand name="Linux" icon={linux} />.
           </p>
           <p>
-            Fellows from Linux Lagos and the Google programs, and people I mentored through Andela, have gone on to become
-            senior engineers, engineering leads and more.
+            Fellows from Linux Lagos and the Google programs, and people I mentored through{' '}
+            <Brand name="Andela" icon={andela} />, have gone on to become senior engineers, engineering leads and more.
           </p>
         </section>
         <Rows title="Open source" rows={PROJECTS} />
