@@ -55,8 +55,7 @@
   margin-top: 1.25rem;
 }
 
-.combo,
-.caption span {
+.combo {
   color: var(--ink);
 }
 

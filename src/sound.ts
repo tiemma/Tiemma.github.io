@@ -48,6 +48,7 @@ function drop(ctx: AudioContext, at: number, from: number, to: number, level: nu
 export function playThud(power: number) {
   const ctx = audio()
   const at = ctx.currentTime
-  drop(ctx, at, 120 + power * 30, 38, 0.5 + power * 0.25, 0.24)
+  drop(ctx, at, 120 + power * 30, 38, 0.35 + power * 0.15, 0.24)
+  drop(ctx, at, 420, 160, 0.2 + power * 0.1, 0.1)
   hiss(ctx, at, 'lowpass', 1400, 0.35, 0.07)
 }

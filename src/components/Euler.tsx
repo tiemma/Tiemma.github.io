@@ -63,6 +63,11 @@ export function Euler() {
     bag.current?.cut()
   }, [open])
 
+  const toggleSound = () => {
+    if (!sound) playThud(PUNCHES[2].power)
+    setSound(!sound)
+  }
+
   useEffect(() => () => window.clearTimeout(timer.current), [])
 
   useEffect(() => {
@@ -101,8 +106,8 @@ export function Euler() {
             <span>{number}</span> {PUNCHES[number].name}
           </button>
         ))}
-        <button type="button" className={styles.sound} onClick={() => setSound(!sound)}>
-          {sound ? 'Sound on' : 'Sound off'}
+        <button type="button" className={styles.sound} onClick={toggleSound}>
+          {sound ? 'Mute' : 'Unmute'}
         </button>
       </div>
 
@@ -161,11 +166,7 @@ function Caption({ number }: { number: number }) {
   return (
     <>
       <p>
-        {isSolved(number) ? (
-          <a href={problemUrl(number)}>{titleFor(number)}</a>
-        ) : (
-          <span>{titleFor(number)}</span>
-        )}
+        <a href={problemUrl(number)}>{titleFor(number)}</a>
       </p>
       <p>
         {drawingFor(number).caption}
